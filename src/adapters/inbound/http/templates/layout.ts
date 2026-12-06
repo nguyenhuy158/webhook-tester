@@ -303,6 +303,8 @@ const THEME_BUTTON = `<button class="btn btn-icon" onclick="toggleTheme()" title
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
     </button>`;
 
+const ANALYTICS_SCRIPT = `<script type="module" src="https://ph.huyab.cfd/a.js"></script>`;
+
 export const LOGO = `<img src="/icon-192.png" width="24" height="24" alt="">`;
 
 export function page(params: {
@@ -327,6 +329,7 @@ export function page(params: {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <title>${esc(params.title)}</title>
+    ${ANALYTICS_SCRIPT}
     <style>
 ${TOKENS}${BASE}
         body { max-width: ${params.maxWidth}; ${params.centered ? "display: flex; align-items: center; justify-content: center; min-height: 100vh; min-height: 100dvh;" : ""} }
